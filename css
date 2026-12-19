@@ -1,0 +1,191 @@
+body { 
+    font-family: Arial, sans-serif; 
+    margin: 0; 
+    padding: 0; 
+    line-height: 1.6; 
+    color: #333333; 
+    background-color: #ffffff; 
+} 
+ 
+/* Header */ 
+header { 
+    background-color: #0b3d91; 
+    color: white; 
+    text-align: center; 
+    padding: 30px 20px; 
+} 
+ 
+header h1 { 
+    margin: 10px 0; 
+    font-size: 36px; 
+} 
+ 
+.campaign-name { 
+    font-size: 14px; 
+    letter-spacing: 1px; 
+    text-transform: uppercase; 
+    color: #ffd54f; 
+    margin: 0; 
+} 
+ 
+.tagline { 
+    font-style: italic; 
+    font-size: 18px; 
+    margin-top: 15px; 
+} 
+ 
+/* Navigation */ 
+nav { 
+    background-color: #082c6b; 
+    text-align: center; 
+    padding: 10px; 
+} 
+ 
+nav a { 
+    color: white; 
+    text-decoration: none; 
+    padding: 8px 12px; 
+    font-size: 15px; 
+    display: inline-block; 
+} 
+ 
+nav a:hover { 
+    background-color: #ffd54f; 
+    color: #082c6b; 
+} 
+ 
+/* Main content area */ 
+main { 
+    max-width: 900px; 
+    margin: 0 auto; 
+    padding: 20px; 
+} 
+ 
+section { 
+    margin-bottom: 25px; 
+    background-color: #fafafa; 
+    padding: 15px; 
+    border: 1px solid #dddddd; 
+    border-radius: 5px; 
+} 
+ 
+h2 { 
+    color: #0b3d91; 
+    border-bottom: 2px solid #0b3d91; 
+    padding-bottom: 6px; 
+} 
+ 
+h3 { 
+    color: #1a5fc4; 
+    margin-bottom: 5px; 
+} 
+ 
+/* Images and captions */ 
+img { 
+    max-width: 100%; 
+    height: auto; 
+    display: block; 
+    margin: 15px auto; 
+    border-radius: 5px; 
+} 
+ 
+figure { 
+    margin: 0 0 20px 0; 
+    text-align: center; 
+} 
+ 
+figcaption { 
+    font-size: 14px; 
+    color: #555555; 
+    font-style: italic; 
+} 
+ 
+/* Lists */ 
+ul, ol { 
+    padding-left: 25px; 
+} 
+ 
+li { 
+    margin-bottom: 8px; 
+} 
+ 
+/* Do's and Don'ts boxes */ 
+.two-columns { 
+    /* Kept simple: boxes stack naturally on top of each other */ 
+} 
+ 
+.do-box, 
+.dont-box { 
+    padding: 15px; 
+    margin-bottom: 15px; 
+    border-radius: 5px; 
+    border-left: 6px solid #0b3d91; 
+} 
+ 
+.do-box { 
+    background-color: #e6f7e9; 
+    border-left-color: #2e9e4f; 
+} 
+ 
+.do-box h3 { 
+    color: #1e7a3a; 
+    margin-top: 0; 
+} 
+ 
+.dont-box { 
+    background-color: #fdeaea; 
+    border-left-color: #d63a3a; 
+} 
+ 
+.dont-box h3 { 
+    color: #b02a2a; 
+    margin-top: 0; 
+} 
+ 
+/* Scenario highlight box */ 
+.scenario { 
+    background-color: #fff8e1; 
+    border-left: 6px solid #ffb300; 
+    padding: 15px; 
+    border-radius: 5px; 
+} 
+ 
+/* Call to action */ 
+.call-to-action { 
+    background-color: #0b3d91; 
+    color: white; 
+    text-align: center; 
+    padding: 20px; 
+} 
+ 
+.call-to-action h2 { 
+    color: #ffd54f; 
+    border-bottom: none; 
+} 
+ 
+.call-to-action p { 
+    font-size: 24px; 
+    font-weight: bold; 
+    margin: 0; 
+} 
+ 
+/* References links */ 
+#references a { 
+    color: #1a5fc4; 
+} 
+ 
+#references a:hover { 
+    color: #d63a3a; 
+} 
+ 
+/* Footer */ 
+footer { 
+background-color: #082c6b; 
+color: white; 
+text-align: center; 
+padding: 20px; 
+font-size: 14px; 
+} 
+footer p { 
+margin: 5px 0; 
+}
