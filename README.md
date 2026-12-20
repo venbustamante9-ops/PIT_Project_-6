@@ -1,3 +1,2 @@
 ﻿# PIT_Project_-6
-# PIT_Porject_Group6
-# Hello World
+# Welcome to USTP
