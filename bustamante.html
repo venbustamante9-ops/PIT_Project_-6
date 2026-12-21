@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <h1>My Personal Profile</h1>
+
+</head>
+<body>
+
+    <h2>My personal information</h2>
+
+    <p><b>Name:</b> Alvin C. Bustamante</p>
+
+    <p><b>Student ID:</b> 2026307127
+
+    <p><b>Section:</b> BSIT-1B</p>
+
+    <p>Hi! my name is Alvin C. Bustamante I am 19 year's old my course is BSIT. I live in Purok-2 Canubay Oroquieta City. I like to play music and I like to play online games. I am a friendly person and I like to meet new people.
+    <ul>
+    <img src="https://scontent.fozc1-1.fna.fbcdn.net/v/t1.15752-9/958279144_924640197357299_6936130115306352168_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeF5wgqWYJolUbxeOTFKXvDuP5nl8DHBtMM_meXwMcG0w6HHeYYTTvM4sYCuIR273by08FnW18Oziuj0-waPdRLb&_nc_ohc=S0aRJiOOyvAQ7kNvwHZxnfT&_nc_oc=AdriVcZVsclTJTt5NTqt1zy_hnh4UbKBhaZFbg5cGb8ngiYSI6P0RGg1CngdMCYKERU&_nc_zt=23&_nc_ht=scontent.fozc1-1.fna&_nc_ss=7b3a8&oh=03_Q7cD7AG58cGAUVUk7XHBjVwtWBXqVWAZ_hoXv8f77Bc9KM8vvA&oe=6B505902"
+    width="300">
+    </ul>
+
+    <h5>Assigned Situation Problem</h5>
+    <p>A barangay records the water distributed to 10 households. Create a program that analyzes the quantities and counts how many households received 100 liters or above.
+
+    <h2>C Source Code</h2>
+    <pre><code>
+        
+    #include <stdio.h>
+
+ int main() {
+    int water[NUM_HOUSEHOLDS];
+    int countAbove100 = 0;
+
+    printf("=== Barangay Water Distribution Records ===\n\n");
+
+    // Input water quantities
+    for (int i = 0; i < NUM_HOUSEHOLDS; i++) {
+        printf("Enter water quantity for Household %d (liters): ", i + 1);
+        scanf("%d", &water[i]);
+    }
+
+    // Analyze water distribution
+    printf("\n=== Water Distribution Analysis ===\n");
+
+    for (int i = 0; i < NUM_HOUSEHOLDS; i++) {
+        printf("Household %d: %d liters\n", i + 1, water[i]);
+
+        if (water[i] >= 100) {
+            countAbove100++;
+        }
+    }
+
+    // Display summary
+    printf("\n=== Summary ===\n");
+    printf("Total households: %d\n", NUM_HOUSEHOLDS);
+    printf("Households that received 100 liters or above: %d\n",
+           countAbove100);
+    printf("Households that received less than 100 liters: %d\n",
+           NUM_HOUSEHOLDS - countAbove100);
+
+    return 0;
+}
+
+</code></pre>
+<h2>Program Output</h2>
+
+    <img src="https://scontent.fozc1-1.fna.fbcdn.net/v/t1.15752-9/958278458_1539570724684097_105197505245772797_n.png?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeFK0SON27c93iURvzxI3EAVE6UHhZeCFTsTpQeFl4IVOxHWaxWnMfN1PNwMQcPd7VxDEuD_257V67SNIXLubxW8&_nc_ohc=DF6ta7imbAAQ7kNvwEDQNGx&_nc_oc=AdrSjx1rJaeNTLJdRtGQ-Nw38xEnCLd6emi5pPjK_Dpyz-Sd6aP65XCUzOZpfIwnyjw&_nc_zt=23&_nc_ht=scontent.fozc1-1.fna&_nc_ss=7b3a8&oh=03_Q7cD7AHLhfpidXNCx4crBeUkULKzKaKP-e86_CmWoMJppfA2oA&oe=6B506D06"
+    width="300">
+</body>
+</html>
