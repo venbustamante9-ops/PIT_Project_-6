@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+</head>
+<body>
+    <h2>My personal information</h2>
+    <p><b>Name: Charmille Jeanne B. Havana</b> </p>
+    <p><b>Student ID: 2026306769 </b>
+    <p><b>Section:</b> BSIT-1B</p>
+
+    <p>Hi my name is Charmille Jeanne B. Havana, I'm 18 year's old my course is BSIT. I live in Purok-5 talairon, Oroquieta City. I enjoy listening to music and watching movies in Netflix. I am a friendly person even though im a shy person and I like to meet new people.
+<ul>
+</ul>
+    <img src="https://scontent.fozc1-1.fna.fbcdn.net/v/t39.30808-6/659917104_1653025392790798_6520988625233541897_n.jpg?stp=dst-jpg_tt6&cstp=mx2045x2048&ctp=s2045x2048&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeGKYuf7WMnNuJK5z_yXKBspOVW2AvxFaqY5VbYC_EVqphrhlw4pDvk89qf4PbZmPh0ljYcHgjgEpU06s-0wCRd1&_nc_ohc=yDIK8mBsVO8Q7kNvwFwT8vF&_nc_oc=Adq19F_gC8882wwPqETpjoE4jRohEP2qH1rpX6aXtdLtkPaeFUw_dNbrnQK3QQc0KnQ&_nc_zt=23&_nc_ht=scontent.fozc1-1.fna&_nc_gid=VRhC_9a18KxAs07Ga8SRCQ&_nc_ss=7b3a8&oh=00_AQX-kWOkW31v7UaZ8j8KoMzQ4eRycqD_S6dyks8d4KaoDw&oe=6B1F2FF6" width="350" />
+
+    <h3>Assigned Situation Problem</h5>
+    <p>A fitness instructor records the calories burned by 10 participants. Create a program that analyzes the calories and counts how many participants burned 300 calories or above.</p>
+
+    <h2>C Source Code</h2>
+    <pre><code>
+
+        #include <stdio.h>
+
+    int main() {
+        int calories[10];
+        int count = 0;
+        int total = 0;
+        float average;
+
+    printf("====================================\n");
+    printf("       FITNESS CALORIES COUNTER\n");
+    printf("====================================\n");
+
+    // Input calories burned by 10 participants
+    for (int i = 0; i < 10; i++) {
+        printf("Enter calories burned by Participant %d: ", i + 1);
+        scanf("%d", &calories[i]);
+
+        total = total + calories[i];
+
+        // Check if calories are 300 or above
+        if (calories[i] >= 300) {
+            count++;
+        }
+    }
+
+    // Calculate average calories
+    average = total / 10.0;
+
+    // Display participant records
+    printf("\n====================================\n");
+    printf("         CALORIES RECORD\n");
+    printf("====================================\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Participant %d: %d calories - ",
+               i + 1, calories[i]);
+
+        if (calories[i] >= 300) {
+            printf("Reached 300 or above\n");
+        } else {
+            printf("Below 300 calories\n");
+        }
+    }
+
+    // Display final results
+    printf("\n====================================\n");
+    printf("           FINAL RESULTS\n");
+    printf("====================================\n");
+
+    printf("Total Calories Burned: %d\n", total);
+    printf("Average Calories: %.2f\n", average);
+    printf("Participants who burned 300 calories or above: %d\n", count);
+    printf("Participants below 300 calories: %d\n", 10 - count);
+
+    printf("====================================\n");
+
+    return 0;
+}
+
+</code></pre>
+<h2>Program Output</h2>
+
+    <img src="https://scontent.fozc1-1.fna.fbcdn.net/v/t1.15752-9/958206042_1875922463693208_5345792008150337016_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeFB-Enf4fVZod596fSHwPad2Gppm0N-Q1jYammbQ35DWNuSQxGEx4LGHIAzFr1MCoXhM9KR8SVJCcuJti5SBTXQ&_nc_ohc=aWh3oALX8aQQ7kNvwEppTrm&_nc_oc=AdrWjBzckTifKBHbjk0cMVLlu1pLLywX8TMgXOAGz9lbJlg5iM58CX5hf1Vem3roKUI&_nc_zt=23&_nc_ht=scontent.fozc1-1.fna&_nc_ss=7b3a8&oh=03_Q7cD7AHRY9NaO8f-js2FMe5WCOw7heT9O7JIDvlBf7a-39cA9g&oe=6B5072FC"
+    width="300">
+</body>
+</html>
