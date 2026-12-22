@@ -1,27 +1,120 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me</title>
+    <title>Profile</title>
+    <link rel="stylesheet" href="laranjo.css">
 </head>
 <body>
-    
-     <span style='font-size:50px;'>&#128526;</span>
-    <h1>Hi!</h1>
-    <h1>I'm Homer M. Laranjo</h1>
-    <h2>Age: 19</h2>
-    <h2>Course: Bachelor of Science in Information Technology</h2>
-    <h2>My Profile:</h2>
-    <img src="https://mail.google.com/mail/u/0/?ui=2&ik=6ec421bf7b&attid=0.1&permmsgid=msg-f:1883447867297755568&th=1a2359db3b3ff1b0&view=att&disp=safe&realattid=1a2359d699e74a01fa21&zw" width="350" /> 
-    <h3>Where I Lived:</h3>
-    <a href="8.467386, 123.780862">Click Here</a>
-    <p>I am 18 years old from Oroquieta City. I am someone who wants to live a 
-        healthy lifestyle and take good care of my body and mind. One of my biggest 
-        goals is to live a long and happy life, hopefully reaching 100 years old or 
-        even beyong. I want to achieve this by eating healthy foods, exercising regularly, 
-        getting enough sleep, and maintaning a positive mindset.
-    </p>
 
+    <header>
+        <div class="logos">
+            <img src="logo.jpg" alt="USTP logo" class="ustp-logo">
+            <img src="IT logo.jpg" alt="USTP Oroquieta Department of Information Technology logo">
+        </div>
+        <p class="campaign-name">USTP Oroquieta | Department of Information Technology</p>
+        <h1>About Me</h1>
+        <p class="tagline">IT112 | Computer Programming 1</p>
+    </header>
+
+    <main>
+        <section>
+            <img src="me.jpeg" alt="Profile Picture" width="230" height="300">
+            <p><b>Name:</b> Homer M. Laranjo</p>
+            <p><b>Student I.D:</b> 2026306878</p>
+            <p><b>Section:</b> BSIT- 1B</p>
+            <p><b>Age:</b> 19</p>
+            <p><b>Description:</b> I am a passionate I.T student with a strong interest in AI development
+                and Cyber Security.</p>
+        </section>
+
+        <section>
+            <h2>Assign Task:</h2>
+            <p><b>A printing shop records the sales from 10 transactions.
+                Create a program that analyzes the sales and counts how many transactions reached ₱500 or above.</b></p>
+        </section>
+
+        <section>
+            <h3>C Source Code</h3>
+
+<pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    int sales[10];  
+    int total = 0;  
+    int average;  
+    int highest, lowest;  
+    int target = 500;  
+    int count = 0;  
+    int i;
+
+
+    for (i = 0; i &lt; 10; i++) {
+        printf("Enter sale for transaction %d:", i + 1);
+        scanf("%d", &amp;sales[i]);
+    }
+
+
+    highest = sales[0];
+    lowest = sales[0];
+
+
+    for (i = 0; i &lt; 10; i++) {
+
+
+        total = total + sales[i];
+
+
+        if (sales[i] &gt; highest) {
+            highest = sales[i];
+        }
+        if (sales[i] &lt; lowest) {
+            lowest = sales[i];
+        }
+
+
+        if (sales[i] &gt;= target) {
+            count = count + 1;
+        } else {
+
+        }
+    }
+
+
+    average = total / 10;
+
+
+    printf("\n===== SALES REPORT =====\n");
+    printf("All sales entered:\n");
+    for (i = 0; i &lt; 10; i++) {
+        printf("Transaction %d: %d\n", i + 1, sales[i]);
+    }
+
+    printf("\nTotal sales: %d\n", total);
+    printf("Average sale: %d\n", average);
+    printf("Highest sale: %d\n", highest);
+    printf("Lowest sale: %d\n", lowest);
+    printf("Transactions that reached P500 or above: %d\n", count);
+
+    return 0;
+}</code></pre>
+        </section>
+
+        <section>
+            <h3>Program Output</h3>
+            <img src="output.png" alt="output" width="350" height="550">
+        </section>
+
+        <div class="buttons">
+            <button class="back-button" onclick="window.location.href='IT112.html'">Back</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>University of Science and Technology of Southern Philippines</p>
+        <p>Oroquieta City | BSIT Group 6</p>
+    </footer>
 
 </body>
 </html>
