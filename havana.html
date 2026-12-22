@@ -47,8 +47,63 @@
             <h2>C Source Code</h2>
 <pre><code>#include &lt;stdio.h&gt;
 
+#include <stdio.h>
+
 int main() {
-    /* ...paste the rest of your C code here, unchanged... */
+    int calories[10];
+    int count = 0;
+    int total = 0;
+    float average;
+
+    printf("====================================\n");
+    printf(" FITNESS CALORIES COUNTER\n");
+    printf("====================================\n");
+
+    // Input calories burned by 10 participants
+    for (int i = 0; i < 10; i++) {
+        printf("Enter calories burned by Participant %d: ", i + 1);
+        scanf("%d", &calories[i]);
+
+        total = total + calories[i];
+
+        // Check if calories are 300 or above
+        if (calories[i] >= 300) {
+            count++;
+        }
+    }
+
+    // Calculate average calories
+    average = total / 10.0;
+
+    // Display participant records
+    printf("\n====================================\n");
+    printf(" CALORIES RECORD\n");
+    printf("====================================\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Participant %d: %d calories - ",
+               i + 1, calories[i]);
+
+        if (calories[i] >= 300) {
+            printf("Reached 300 or above\n");
+        } else {
+            printf("Below 300 calories\n");
+        }
+    }
+
+    // Display final results
+    printf("\n====================================\n");
+    printf(" FINAL RESULTS\n");
+    printf("====================================\n");
+
+    printf("Total Calories Burned: %d\n", total);
+    printf("Average Calories: %.2f\n", average);
+    printf("Participants who burned 300 calories or above: %d\n", count);
+    printf("Participants below 300 calories: %d\n", 10 - count);
+
+    printf("====================================\n");
+
+    return 0;
 }
 </code></pre>
         </section>

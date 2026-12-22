@@ -1,122 +1,266 @@
-/* ==========================================================
-   RESET & BASE
-   ========================================================== */
-* {
+body {
+    font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #ffffff;
 }
 
-body {
-    font-family: 'Segoe UI', sans-serif;
-    background: #f3edff;
-    color: #39304d;
-    line-height: 1.7;
-    padding: 35px 15px;
+/* Header */
+header {
+    background-color: #0b3d91;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
 }
 
-/* ==========================================================
-   TEXT
-   ========================================================== */
-/* Main headings */
+header h1 {
+    margin: 10px 0;
+    font-size: 36px;
+}
+
+header p {
+    color: #ffd54f;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.campaign-name {
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #ffd54f;
+    margin: 0;
+}
+
+.tagline {
+    font-style: italic;
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+/* Navigation */
+nav {
+    background-color: #082c6b;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    font-size: 15px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #ffd54f;
+    color: #082c6b;
+}
+
+/* Main content area */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 25px;
+    background-color: #fafafa;
+    padding: 15px;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+}
+
 h2 {
-    color: #7545a8;
-    margin: 30px auto 15px;
-    padding-bottom: 10px;
-    border-bottom: 2px solid #d8c1f5;
-    max-width: 850px;
+    color: #0b3d91;
+    border-bottom: 2px solid #0b3d91;
+    padding-bottom: 6px;
 }
 
 h3 {
-    color: #7545a8;
-    margin-top: 30px;
-    font-size: 23px;
+    color: #1a5fc4;
+    margin-bottom: 5px;
 }
 
-/* Paragraphs */
-p {
-    max-width: 850px;
-    margin: 12px auto;
-    background: white;
-    padding: 12px 18px;
-    border-radius: 10px;
-    box-shadow: 0 3px 10px rgba(90, 55, 130, 0.08);
-}
-
-/* ==========================================================
-   IMAGES
-   ========================================================== */
-/* Profile and output images */
+/* Images and captions */
 img {
-    display: block;
-    max-width: 35%;
+    max-width: 100%;
     height: auto;
-    margin: 25px auto;
-    border: 5px solid white;
-    border-radius: 18px;
-    box-shadow: 0 8px 20px rgba(80, 50, 120, 0.18);
+    display: block;
+    margin: 15px auto;
+    border-radius: 5px;
 }
 
-/* Hover effect */
-img:hover {
-    transform: scale(1.02);
-    transition: 0.3s ease;
+figure {
+    margin: 0 0 20px 0;
+    text-align: center;
 }
 
-/* ==========================================================
-   CODE
-   ========================================================== */
-/* C source code */
-pre {
-    max-width: 850px;
-    margin: 20px auto;
-    padding: 25px;
-    background: #292238;
-    color: #e8d9ff;
-    border-left: 6px solid #a77bd5;
-    border-radius: 12px;
-    overflow-x: auto;
-    font-size: 13px;
+figcaption {
+    font-size: 14px;
+    color: #555555;
+    font-style: italic;
 }
 
-code {
-    font-family: Consolas, monospace;
+/* Lists */
+ul, ol {
+    padding-left: 25px;
 }
 
-/* ==========================================================
-   BUTTON (added to match the theme)
-   ========================================================== */
+li {
+    margin-bottom: 8px;
+}
+
+/* Do's and Don'ts boxes */
+.do-box,
+.dont-box {
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border-left: 6px solid #0b3d91;
+}
+
+.do-box {
+    background-color: #e6f7e9;
+    border-left-color: #2e9e4f;
+}
+
+.do-box h3 {
+    color: #1e7a3a;
+    margin-top: 0;
+}
+
+.dont-box {
+    background-color: #fdeaea;
+    border-left-color: #d63a3a;
+}
+
+.dont-box h3 {
+    color: #b02a2a;
+    margin-top: 0;
+}
+
+/* Scenario highlight box */
+.scenario {
+    background-color: #fff8e1;
+    border-left: 6px solid #ffb300;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* Call to action */
+.call-to-action {
+    background-color: #0b3d91;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.call-to-action h2 {
+    color: #ffd54f;
+    border-bottom: none;
+}
+
+.call-to-action p {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* References links */
+#references a {
+    color: #1a5fc4;
+}
+
+#references a:hover {
+    color: #d63a3a;
+}
+
+/* Back button */
 .back-button {
     display: block;
-    margin: 20px auto;
-    padding: 10px 28px;
-    border: none;
-    border-radius: 999px;
-    background: #7545a8;
+    margin: 15px auto 0;
+    background-color: #082c6b;
     color: white;
-    font: 600 15px 'Segoe UI', sans-serif;
+    border: none;
+    padding: 12px 28px;
+    font-size: 16px;
+    border-radius: 5px;
     cursor: pointer;
-    transition: background 0.2s ease;
 }
 
 .back-button:hover {
-    background: #a77bd5;
+    background-color: #ffd54f;
+    color: #082c6b;
 }
 
-/* ==========================================================
-   MOBILE RESPONSIVE
-   ========================================================== */
+.stacked-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Profile page */
+.profile {
+    text-align: center;
+}
+
+.avatar {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #0b3d91;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #ffd54f;
+    color: #082c6b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 3px 12px;
+    border-radius: 5px;
+    margin: 0;
+}
+
+.details p {
+    margin: 4px 0;
+}
+
+pre {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-left: 6px solid #0b3d91;
+    border-radius: 5px;
+    padding: 15px;
+    overflow-x: auto;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    background-color: #082c6b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Small screens */
 @media (max-width: 600px) {
-    body {
-        padding: 15px 10px;
-    }
-
-    h2 {
-        font-size: 21px;
-    }
-
-    pre {
-        padding: 15px;
-        font-size: 11px;
+    header h1 {
+        font-size: 26px;
     }
 }
