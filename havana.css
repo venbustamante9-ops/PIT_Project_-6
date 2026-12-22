@@ -1,0 +1,122 @@
+/* ==========================================================
+   RESET & BASE
+   ========================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f3edff;
+    color: #39304d;
+    line-height: 1.7;
+    padding: 35px 15px;
+}
+
+/* ==========================================================
+   TEXT
+   ========================================================== */
+/* Main headings */
+h2 {
+    color: #7545a8;
+    margin: 30px auto 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #d8c1f5;
+    max-width: 850px;
+}
+
+h3 {
+    color: #7545a8;
+    margin-top: 30px;
+    font-size: 23px;
+}
+
+/* Paragraphs */
+p {
+    max-width: 850px;
+    margin: 12px auto;
+    background: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(90, 55, 130, 0.08);
+}
+
+/* ==========================================================
+   IMAGES
+   ========================================================== */
+/* Profile and output images */
+img {
+    display: block;
+    max-width: 35%;
+    height: auto;
+    margin: 25px auto;
+    border: 5px solid white;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(80, 50, 120, 0.18);
+}
+
+/* Hover effect */
+img:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease;
+}
+
+/* ==========================================================
+   CODE
+   ========================================================== */
+/* C source code */
+pre {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 25px;
+    background: #292238;
+    color: #e8d9ff;
+    border-left: 6px solid #a77bd5;
+    border-radius: 12px;
+    overflow-x: auto;
+    font-size: 13px;
+}
+
+code {
+    font-family: Consolas, monospace;
+}
+
+/* ==========================================================
+   BUTTON (added to match the theme)
+   ========================================================== */
+.back-button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 28px;
+    border: none;
+    border-radius: 999px;
+    background: #7545a8;
+    color: white;
+    font: 600 15px 'Segoe UI', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.back-button:hover {
+    background: #a77bd5;
+}
+
+/* ==========================================================
+   MOBILE RESPONSIVE
+   ========================================================== */
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    pre {
+        padding: 15px;
+        font-size: 11px;
+    }
+}

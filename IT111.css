@@ -1,0 +1,215 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+line-height: 1.6;
+color: #333333;
+background-color: #ffffff;
+}
+
+/* Header */
+header {
+background-color: #0b3d91;
+color: white;
+text-align: center;
+padding: 30px 20px;
+}
+
+header h1 {
+margin: 10px 0;
+font-size: 36px;
+}
+
+.campaign-name {
+font-size: 14px;
+letter-spacing: 1px;
+text-transform: uppercase;
+color: #ffd54f;
+margin: 0;
+}
+
+.tagline {
+font-style: italic;
+font-size: 18px;
+margin-top: 15px;
+}
+
+/* Logos in the header */
+.logos {
+margin-bottom: 10px;
+}
+
+.logos img {
+display: inline-block;
+height: 110px;
+width: auto;
+margin: 5px 15px;
+}
+
+/* The USTP logo has a white background, so we put it in a white box */
+.logos .ustp-logo {
+background-color: #ffffff;
+padding: 6px;
+border-radius: 8px;
+}
+
+/* Main content area */
+main {
+max-width: 900px;
+margin: 0 auto;
+padding: 20px;
+}
+
+section {
+margin-bottom: 25px;
+background-color: #fafafa;
+padding: 15px;
+border: 1px solid #dddddd;
+border-radius: 5px;
+}
+
+h2 {
+color: #0b3d91;
+border-bottom: 2px solid #0b3d91;
+padding-bottom: 6px;
+}
+
+h3 {
+color: #1a5fc4;
+margin-bottom: 5px;
+}
+
+/* Button */
+.enter-button {
+background-color: #ffd54f;
+color: #082c6b;
+border: none;
+padding: 12px 28px;
+font-size: 16px;
+border-radius: 5px;
+cursor: pointer;
+}
+
+.enter-button:hover {
+background-color: #082c6b;
+color: white;
+}
+
+/* Lists */
+ul, ol {
+padding-left: 25px;
+}
+
+li {
+margin-bottom: 8px;
+}
+
+/* Members box */
+.members {
+background-color: #fff8e1;
+border-left: 6px solid #ffb300;
+padding: 15px;
+border-radius: 5px;
+}
+
+.members h3 {
+margin-top: 0;
+}
+
+/* Thank you section */
+.thank-you {
+background-color: #0b3d91;
+color: white;
+text-align: center;
+padding: 20px;
+}
+
+.thank-you h2 {
+color: #ffd54f;
+border-bottom: none;
+margin: 0;
+}
+
+/* Footer */
+footer {
+background-color: #082c6b;
+color: white;
+text-align: center;
+padding: 20px;
+font-size: 14px;
+}
+
+footer p {
+margin: 5px 0;
+}
+
+/* Button row (used on the projects page) */
+.buttons {
+text-align: center;
+}
+
+.buttons button {
+margin: 8px;
+}
+
+/* Back button */
+.back-button {
+background-color: #082c6b;
+color: white;
+border: none;
+padding: 12px 28px;
+font-size: 16px;
+border-radius: 5px;
+cursor: pointer;
+}
+
+.back-button:hover {
+background-color: #ffd54f;
+color: #082c6b;
+}
+
+/* ===== Extras (needed by the IT111, IT112 and profile pages) ===== */
+
+/* Buttons stacked one above the other, centered */
+.stacked-buttons {
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+.stacked-buttons button {
+width: 220px;
+margin: 8px 0;
+}
+
+/* Wider stacked buttons (for long button names) */
+.wide-buttons button {
+width: 300px;
+max-width: 100%;
+}
+
+/* Images (profile photo and program output) */
+img {
+max-width: 100%;
+height: auto;
+display: block;
+margin: 15px auto;
+border-radius: 5px;
+}
+
+/* Code block */
+pre {
+background-color: #fafafa;
+border: 1px solid #dddddd;
+border-left: 6px solid #0b3d91;
+border-radius: 5px;
+padding: 15px;
+overflow-x: auto;
+font-size: 14px;
+line-height: 1.4;
+}
+
+code {
+font-family: Consolas, "Courier New", monospace;
+color: #333333;
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="bustamante.css">
+</head>
+<body>
+
+    <header>
+        <div class="logos">
+            <img src="logo.jpg" alt="USTP logo" class="ustp-logo">
+            <img src="IT logo.jpg" alt="USTP Oroquieta Department of Information Technology logo">
+        </div>
+        <p class="campaign-name">USTP Oroquieta | Department of Information Technology</p>
+        <h1>My Personal Profile</h1>
+        <p class="tagline">IT112 | Computer Programming 1</p>
+    </header>
+
+    <main>
+        <section class="profile-card">
+            <img src="bustamante.png" alt="Profile Picture" width="230" height="300">
+
+            <h2>My personal information</h2>
+
+            <p><b>Name:</b> Alvin C. Bustamante</p>
+
+            <p><b>Student ID:</b> 2026307127</p>
+
+            <p><b>Section:</b> BSIT-1B</p>
+
+            <p>Hi! my name is Alvin C. Bustamante I am 19 year's old my course is BSIT. I live in Purok-2 Canubay Oroquieta City. I like to play music and I like to play online games. I am a friendly person and I like to meet new people.</p>
+        </section>
+
+        <section>
+            <h3>Assigned Situation Problem</h3>
+            <p>A barangay records the water distributed to 10 households. Create a program that analyzes the quantities and counts how many households received 100 liters or above.</p>
+        </section>
+
+        <section>
+            <h3>C Source Code</h3>
+
+<pre><code>#include &lt;stdio.h&gt;
+
+#define NUM_HOUSEHOLDS 10
+
+int main() {
+    int water[NUM_HOUSEHOLDS];
+    int countAbove100 = 0;
+
+    printf("=== Barangay Water Distribution Records ===\n\n");
+
+    // Input water quantities
+    for (int i = 0; i &lt; NUM_HOUSEHOLDS; i++) {
+        printf("Enter water quantity for Household %d (liters): ", i + 1);
+        scanf("%d", &amp;water[i]);
+    }
+
+    // Analyze water distribution
+    printf("\n=== Water Distribution Analysis ===\n");
+
+    for (int i = 0; i &lt; NUM_HOUSEHOLDS; i++) {
+        printf("Household %d: %d liters\n", i + 1, water[i]);
+
+        if (water[i] &gt;= 100) {
+            countAbove100++;
+        }
+    }
+
+    // Display summary
+    printf("\n=== Summary ===\n");
+    printf("Total households: %d\n", NUM_HOUSEHOLDS);
+    printf("Households that received 100 liters or above: %d\n",
+           countAbove100);
+    printf("Households that received less than 100 liters: %d\n",
+           NUM_HOUSEHOLDS - countAbove100);
+
+    return 0;
+}</code></pre>
+        </section>
+
+        <section>
+            <h3>Program Output</h3>
+            <img src="alvin.jpg" alt="alvin" width="350" height="550">
+        </section>
+
+        <div class="buttons">
+            <button class="back-button" onclick="window.location.href='IT112.html'">Back</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>University of Science and Technology of Southern Philippines</p>
+        <p>Oroquieta Campus | BSIT Group 6</p>
+    </footer>
+
+</body>
+</html>
